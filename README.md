@@ -20,13 +20,7 @@ It can home all three axes and draw a 5 × 5 cm square without tearing the paper
 
 ## Demo
 
-GitHub does not play video inside a README. The photo is a still of the plotter making doodles. **Click it to open the video** from the [`Videos`](Videos) folder.
-
-<a href="Videos/pen%20ploter%20making%20doodles.MP4">
-  <img src="Pictures/Pen%20plotter%20made%20doodles%20V2.JPEG" alt="Pen plotter making doodles. Click to play the video." width="720">
-</a>
-
-[Play the doodle video](<Videos/pen ploter making doodles.MP4>)
+![Pen plotter drawing square](Videos/pen%20plotter%20drawing%20square%20for%20readme.gif)
 
 Other clips in the same folder: the first prototype with two stepper motors, a single stepper moving, and the plotter drawing a square.
 
