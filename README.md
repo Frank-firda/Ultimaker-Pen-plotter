@@ -1,7 +1,5 @@
 # Ultimaker Pen Plotter
 
-**English** | [Nederlands](README.nl.md)
-
 A retired Ultimaker, rebuilt as a pen plotter. The printer came from [Firda Sneek](https://www.firda.nl/) in 2026, after the school replaced its Ultimakers with Bambu Lab P2S machines. On this one the heated bed had failed, so the frame and stepper motors were kept and used to draw on paper.
 
 The project documents call the machine an Ultimaker 2S. The badge on the printer reads Ultimaker 2+.
